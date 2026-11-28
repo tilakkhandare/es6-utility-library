@@ -1,0 +1,17 @@
+{
+  "name": "es6-utility-library",
+  "version": "1.0.0",
+  "description": "A modular utility library built with ES6 syntax and ES modules",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "javascript",
+    "es6",
+    "modules",
+    "utilities"
+  ],
+  "license": "MIT"
+}
